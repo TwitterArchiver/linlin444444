@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1699445300950093824",
+    "conversation_id": "2131739621210063034",
+    "created_at": "2026-12-22T23:55:15.000Z",
+    "display_text_range": [
+      28,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T00:55:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135524600167706993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1941739973448957952",
+          "start": 0,
+          "username": "naijiujiang"
+        },
+        {
+          "end": 27,
+          "id": "949885601444020224",
+          "start": 13,
+          "username": "AnarchyUnity3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135524600167706993",
+    "in_reply_to_user_id": "1941739973448957952",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131839392331530739",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@naijiujiang @AnarchyUnity3 传奇人物现在在哪发财呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1699445300950093824",
+        "conversation_id": "2131739621210063034",
+        "created_at": "2026-12-22T23:55:15.000Z",
+        "display_text_range": [
+          28,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T00:55:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135524600167706993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1941739973448957952",
+              "start": 0,
+              "username": "naijiujiang"
+            },
+            {
+              "end": 27,
+              "id": "949885601444020224",
+              "start": 13,
+              "username": "AnarchyUnity3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135524600167706993",
+        "in_reply_to_user_id": "1941739973448957952",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131839392331530739",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naijiujiang @AnarchyUnity3 传奇人物现在在哪发财呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1941739973448957952",
+        "conversation_id": "2131739621210063034",
+        "created_at": "2026-12-12T19:51:33.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T20:51:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131839392331530739"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "949885601444020224",
+              "start": 0,
+              "username": "AnarchyUnity3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131839392331530739",
+        "in_reply_to_user_id": "949885601444020224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 105,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131739621210063034",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AnarchyUnity3 药圈的传奇人物都在哪呢？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-06T15:31:58.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "MO",
+              "full_name": "Macau, Macau, Macao",
+              "geo": {
+                "coordinates": [
+                  113.54611,
+                  22.20056
+                ],
+                "type": "Point"
+              },
+              "locality": "Macau",
+              "region": "Macau"
+            }
+          ]
+        },
+        "description": "林林婊翻全世界",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "laa.onl",
+                "end": 23,
+                "expanded_url": "https://www.laa.onl",
+                "start": 0,
+                "url": "https://t.co/ccXEa3StK7"
+              }
+            ]
+          }
+        },
+        "id": "1699445300950093824",
+        "is_identity_verified": false,
+        "location": "Macau",
+        "most_recent_tweet_id": "2135524600167706993",
+        "name": "林林林林林",
+        "pinned_tweet_id": "1937100433887216005",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1908615592078434304/ofFo_Pzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5838,
+          "following_count": 60,
+          "like_count": 652,
+          "listed_count": 14,
+          "media_count": 36,
+          "tweet_count": 108
+        },
+        "url": "https://t.co/ccXEa3StK7",
+        "username": "linlin444444",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-06T06:04:37.000Z",
+        "description": "。。。",
+        "id": "1941739973448957952",
+        "is_identity_verified": false,
+        "location": "未知",
+        "most_recent_tweet_id": "2134706659864031397",
+        "name": "何?",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083183330162278400/efmQdkiB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 118,
+          "like_count": 8916,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 494
+        },
+        "url": "",
+        "username": "naijiujiang",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-07T06:09:10.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人，11年，传奇药师攒学费中☠️恋人@8yellowmika8/正在期盼大麻与致幻剂合法化/提问https://t.co/Q0NvoZO8xm\ndis群组：https://t.co/qo02O9G4mC",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 59,
+                "username": "8yellowmika8"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/anarchy18939",
+                "end": 112,
+                "expanded_url": "https://ngl.link/anarchy18939",
+                "start": 89,
+                "url": "https://t.co/Q0NvoZO8xm"
+              },
+              {
+                "display_url": "discord.gg/V9hxkR3B",
+                "end": 142,
+                "expanded_url": "https://discord.gg/V9hxkR3B",
+                "start": 119,
+                "url": "https://t.co/qo02O9G4mC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/rdnIyxYAJs"
+              }
+            ]
+          }
+        },
+        "id": "949885601444020224",
+        "is_identity_verified": false,
+        "location": "tg找我",
+        "most_recent_tweet_id": "2135421829443654141",
+        "name": "🧪安那其联盟³",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/949885601444020224/1796375636",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1245,
+          "following_count": 455,
+          "like_count": 563,
+          "listed_count": 3,
+          "media_count": 68,
+          "tweet_count": 661
+        },
+        "url": "https://t.co/rdnIyxYAJs",
+        "username": "AnarchyUnity3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
